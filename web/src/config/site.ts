@@ -9,6 +9,6 @@ export const SITE_TITLE = "みらい議会＠葛城市";
 export const HERO_IMAGE_PATH = "/images/hero-katsuragi.webp";
 export const HERO_IS_AI_GENERATED = true;
 export const HERO_IMAGE_ALT =
-  "乙川とあま城、桜を望む葛城市らしい風景のイラスト";
-export const LAST_UPDATED = "2026-12-25";
-export const NEXT_UPDATE = "2027-01-01";
+  "桜を望む葛城市らしい風景のイラスト";
+export const LAST_UPDATED = "2027-01-01";
+export const NEXT_UPDATE = "2027-01-08";
